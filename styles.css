@@ -1,0 +1,66 @@
+/* Estilos personalizados para estética industrial y controles táctiles */
+body {
+    background-color: #090d16;
+    color: #f8fafc;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Personalización del deslizador de temperatura */
+input[type=range] {
+    -webkit-appearance: none;
+    background: transparent;
+}
+input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 8px;
+    cursor: pointer;
+    background: #1e293b;
+    border-radius: 999px;
+    border: 1px solid #334155;
+}
+input[type=range]::-webkit-slider-thumb {
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    background: #f97316;
+    cursor: pointer;
+    -webkit-appearance: none;
+    margin-top: -9px;
+    box-shadow: 0 0 12px rgba(249, 115, 22, 0.6);
+    border: 2px solid #fff;
+    transition: transform 0.1s ease;
+}
+input[type=range]::-webkit-slider-thumb:active {
+    transform: scale(1.15);
+}
+
+/* Animación de pulso térmico cuando la plancha está encendida */
+@keyframes thermalPulse {
+    0%, 100% {
+        box-shadow: 0 0 15px rgba(239, 68, 68, 0.35), inset 0 0 10px rgba(249, 115, 22, 0.2);
+        border-color: rgba(249, 115, 22, 0.7);
+    }
+    50% {
+        box-shadow: 0 0 28px rgba(239, 68, 68, 0.65), inset 0 0 18px rgba(249, 115, 22, 0.4);
+        border-color: rgba(239, 68, 68, 0.95);
+    }
+}
+.heater-active-glow {
+    animation: thermalPulse 2s infinite ease-in-out;
+}
+
+/* Scrollbar estilizado para el bloque de código */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}

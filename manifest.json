@@ -1,0 +1,24 @@
+{
+  "name": "ThermoC3 - Control Térmico ESP32-C3",
+  "short_name": "ThermoC3",
+  "description": "Monitor y controlador de plancha de calentamiento por WiFi para ESP32-C3",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#0f172a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
